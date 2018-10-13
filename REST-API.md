@@ -14,6 +14,9 @@
   * query parameter:
     - random: "t"/"f"
       * 참이면 랜덤, 거짓이면 제목 알파벳 순서대로
+    - category: 1, 2, 3, 4, 5
+      * 1,2,3,4차 산업혁명 의미
+      * 5는 새로 작성된 기사
     - amount: 숫자
       * 줄 뉴스의 개수
   * example:
