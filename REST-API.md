@@ -12,9 +12,9 @@
 - `GET /news`:
   * description: 뉴스 가져오기
   * query parameter:
-    - random: boolean
+    - random: "true"/"false"
       * 참이면 랜덤, 거짓이면 제목 알파벳 순서대로
-    - amount: number
+    - amount: 숫자
       * 줄 뉴스의 개수
   * example:
 ```json
