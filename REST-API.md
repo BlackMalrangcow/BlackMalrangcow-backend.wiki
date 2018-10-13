@@ -5,7 +5,7 @@
 {
   "title": "뉴스 제목",
   "date": "yyyy-mm-dd",
-  "preview": "미리보기 내용",
+  "preview": "base64로 인코딩 된 이미지",
   "content": "내용...."
 }
 ```
@@ -25,13 +25,13 @@
 {
   "title": "뉴스 제목 1",
   "date": "yyyy-mm-dd",
-  "preview": "미리보기 내용",
+  "preview": "base64로 인코딩 된 이미지",
   "content": "내용...."
 },
 {
   "title": "뉴스 제목 2",
   "date": "yyyy-mm-dd",
-  "preview": "미리보기 내용",
+  "preview": "base64로 인코딩 된 이미지",
   "content": "내용...."
 }
 ]
