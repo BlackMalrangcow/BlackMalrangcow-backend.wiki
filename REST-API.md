@@ -1,9 +1,8 @@
-- `GET /news/:id`:
+- `GET /news/:category/:title`:
   * description: 특정 id의 뉴스
   * example:
 ```json
 {
-  "title": "뉴스 제목",
   "content": "내용...."
 }
 ```
@@ -20,14 +19,14 @@
 ```json
 [
 {
-  "id": id,
   "title": "뉴스 제목 1",
   "category": 1-4까지 숫자,
+  "preview": src
 },
 {
-  "id": id,
   "title": "뉴스 제목 2",
   "category": 1-4까지 숫자,
+"preview": src
 }
 ]
 ```
