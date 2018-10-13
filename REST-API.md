@@ -1,0 +1,37 @@
+- `GET /news/:id`:
+  * description: 특정 id의 뉴스
+  * example:
+```json
+{
+  "title": "뉴스 제목",
+  "date": "yyyy-mm-dd",
+  "preview": "미리보기 내용",
+  "content": "내용...."
+}
+```
+- `GET /news`:
+  * query parameter:
+    - random: boolean
+      * 참이면 랜덤, 거짓이면 제목 알파벳 순서대로
+    - amount: number
+      * 줄 뉴스의 개수
+  * example:
+```json
+[
+{
+  "title": "뉴스 제목 1",
+  "date": "yyyy-mm-dd",
+  "preview": "미리보기 내용",
+  "content": "내용...."
+},
+{
+  "title": "뉴스 제목 2",
+  "date": "yyyy-mm-dd",
+  "preview": "미리보기 내용",
+  "content": "내용...."
+}
+]
+```
+- `POST /news`:
+  * description: 뉴스 업로드
+  * example: `GET /news/:id` 와 동일
