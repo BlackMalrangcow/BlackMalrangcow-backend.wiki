@@ -4,8 +4,6 @@
 ```json
 {
   "title": "뉴스 제목",
-  "date": "yyyy-mm-dd",
-  "preview": "base64로 인코딩 된 이미지",
   "content": "내용...."
 }
 ```
@@ -23,19 +21,24 @@
 ```json
 [
 {
+  "id": id,
   "title": "뉴스 제목 1",
-  "date": "yyyy-mm-dd",
   "preview": "base64로 인코딩 된 이미지",
-  "content": "내용...."
 },
 {
+  "id": id,
   "title": "뉴스 제목 2",
-  "date": "yyyy-mm-dd",
   "preview": "base64로 인코딩 된 이미지",
-  "content": "내용...."
 }
 ]
 ```
 - `POST /news`:
   * description: 뉴스 업로드
-  * example: `GET /news/:id` 와 동일
+  * example:
+```json
+{
+  "title": "뉴스 제목",
+  "preview": "base64로 인코딩 된 이미지",
+  "content": "내용"
+}
+```
